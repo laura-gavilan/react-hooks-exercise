@@ -1,0 +1,46 @@
+#root {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.mobile {
+    background-color: aquamarine;
+}
+
+.tablet {
+    background-color: blueviolet;
+}
+
+.desktop {
+    background-color: coral;
+}
+
+.layout-mobile,
+.layout-tablet,
+.layout-desktop {
+    display: grid;
+    gap: 10px; 
+    padding: 10px;
+}
+
+.layout-mobile > div,
+.layout-tablet > div,
+.layout-desktop > div {
+    border: 1px solid black;
+}
+
+
+.layout-mobile {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.layout-tablet {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.layout-desktop {
+    grid-template-columns: repeat(4, 1fr);
+}
